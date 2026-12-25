@@ -1,0 +1,98 @@
+device,name,type,enabled,mode,lag,description
+HQ-DSW1,Port-channel1,lag,true,tagged,,L2 LACP trunk to HQ-DSW2
+HQ-DSW2,Port-channel1,lag,true,tagged,,L2 LACP trunk to HQ-DSW1
+BR-DSW1,Port-channel1,lag,true,tagged,,L2 LACP trunk to BR-DSW2
+BR-DSW2,Port-channel1,lag,true,tagged,,L2 LACP trunk to BR-DSW1
+CORE1,Port-channel1,lag,true,,,L3 LACP routed link to CORE2
+CORE2,Port-channel1,lag,true,,,L3 LACP routed link to CORE1
+EDGE-R1,Loopback0,virtual,true,,,OSPF router ID
+CORE1,Loopback0,virtual,true,,,OSPF router ID
+CORE2,Loopback0,virtual,true,,,OSPF router ID
+HQ-DSW1,Loopback0,virtual,true,,,OSPF router ID
+HQ-DSW2,Loopback0,virtual,true,,,OSPF router ID
+BR-DSW1,Loopback0,virtual,true,,,OSPF router ID
+BR-DSW2,Loopback0,virtual,true,,,OSPF router ID
+EDGE-R1,GigabitEthernet0/0,1000base-t,true,,,"to CORE1 - OSPF, NAT inside"
+EDGE-R1,GigabitEthernet0/1,1000base-t,true,,,"to CORE2 - OSPF, NAT inside"
+EDGE-R1,GigabitEthernet0/2,1000base-t,true,,,"to ISP1 - NAT outside, primary default"
+EDGE-R1,GigabitEthernet0/0/0,1000base-x-sfp,true,,,"to ISP2 - fibre, NAT outside, floating default"
+CORE1,GigabitEthernet1/0/10,1000base-t,true,,,routed /30 to HQ-DSW1
+HQ-DSW1,GigabitEthernet1/0/23,1000base-t,true,,,routed /30 to CORE1
+CORE1,GigabitEthernet1/0/11,1000base-t,true,,,routed /30 to HQ-DSW2
+HQ-DSW2,GigabitEthernet1/0/23,1000base-t,true,,,routed /30 to CORE1
+CORE1,GigabitEthernet1/0/12,1000base-t,true,,,routed /30 to BR-DSW1
+BR-DSW1,GigabitEthernet1/0/23,1000base-t,true,,,routed /30 to CORE1
+CORE1,GigabitEthernet1/0/13,1000base-t,true,,,routed /30 to BR-DSW2
+BR-DSW2,GigabitEthernet1/0/23,1000base-t,true,,,routed /30 to CORE1
+CORE2,GigabitEthernet1/0/10,1000base-t,true,,,routed /30 to HQ-DSW1
+HQ-DSW1,GigabitEthernet1/0/24,1000base-t,true,,,routed /30 to CORE2
+CORE2,GigabitEthernet1/0/11,1000base-t,true,,,routed /30 to HQ-DSW2
+HQ-DSW2,GigabitEthernet1/0/24,1000base-t,true,,,routed /30 to CORE2
+CORE2,GigabitEthernet1/0/12,1000base-t,true,,,routed /30 to BR-DSW1
+BR-DSW1,GigabitEthernet1/0/24,1000base-t,true,,,routed /30 to CORE2
+CORE2,GigabitEthernet1/0/13,1000base-t,true,,,routed /30 to BR-DSW2
+BR-DSW2,GigabitEthernet1/0/24,1000base-t,true,,,routed /30 to CORE2
+HQ-DSW1,GigabitEthernet1/0/4,1000base-t,true,,Port-channel1,Po1 member
+HQ-DSW1,GigabitEthernet1/0/5,1000base-t,true,,Port-channel1,Po1 member
+HQ-DSW1,GigabitEthernet1/0/1,1000base-t,true,tagged,,trunk to HQ-ASW1
+HQ-DSW1,GigabitEthernet1/0/2,1000base-t,true,tagged,,trunk to HQ-ASW2
+HQ-DSW1,GigabitEthernet1/0/3,1000base-t,true,tagged,,trunk to HQ-ASW3
+HQ-DSW1,Vlan10,virtual,true,,,SVI USERS - HSRP active
+HQ-DSW1,Vlan20,virtual,true,,,SVI VOICE - HSRP standby
+HQ-DSW1,Vlan40,virtual,true,,,SVI STAFF-WIFI - HSRP standby
+HQ-DSW1,Vlan50,virtual,true,,,SVI GUEST-WIFI - HSRP standby
+HQ-DSW1,Vlan99,virtual,true,,,SVI MGMT - HSRP active
+HQ-DSW2,GigabitEthernet1/0/4,1000base-t,true,,Port-channel1,Po1 member
+HQ-DSW2,GigabitEthernet1/0/5,1000base-t,true,,Port-channel1,Po1 member
+HQ-DSW2,GigabitEthernet1/0/1,1000base-t,true,tagged,,trunk to HQ-ASW1
+HQ-DSW2,GigabitEthernet1/0/2,1000base-t,true,tagged,,trunk to HQ-ASW2
+HQ-DSW2,GigabitEthernet1/0/3,1000base-t,true,tagged,,trunk to HQ-ASW3
+HQ-DSW2,Vlan10,virtual,true,,,SVI USERS - HSRP standby
+HQ-DSW2,Vlan20,virtual,true,,,SVI VOICE - HSRP active
+HQ-DSW2,Vlan40,virtual,true,,,SVI STAFF-WIFI - HSRP active
+HQ-DSW2,Vlan50,virtual,true,,,SVI GUEST-WIFI - HSRP active
+HQ-DSW2,Vlan99,virtual,true,,,SVI MGMT - HSRP standby
+HQ-ASW1,GigabitEthernet0/1,1000base-t,true,tagged,,trunk to HQ-DSW1
+HQ-ASW1,GigabitEthernet0/2,1000base-t,true,tagged,,trunk to HQ-DSW2
+HQ-ASW1,Vlan99,virtual,true,,,management SVI
+HQ-ASW2,GigabitEthernet0/1,1000base-t,true,tagged,,trunk to HQ-DSW1
+HQ-ASW2,GigabitEthernet0/2,1000base-t,true,tagged,,trunk to HQ-DSW2
+HQ-ASW2,Vlan99,virtual,true,,,management SVI
+HQ-ASW3,GigabitEthernet0/1,1000base-t,true,tagged,,trunk to HQ-DSW1
+HQ-ASW3,GigabitEthernet0/2,1000base-t,true,tagged,,trunk to HQ-DSW2
+HQ-ASW3,Vlan99,virtual,true,,,management SVI
+BR-DSW1,GigabitEthernet1/0/4,1000base-t,true,,Port-channel1,Po1 member
+BR-DSW1,GigabitEthernet1/0/5,1000base-t,true,,Port-channel1,Po1 member
+BR-DSW1,GigabitEthernet1/0/1,1000base-t,true,tagged,,trunk to BR-ASW1
+BR-DSW1,GigabitEthernet1/0/2,1000base-t,true,tagged,,trunk to BR-ASW2
+BR-DSW1,GigabitEthernet1/0/3,1000base-t,true,tagged,,trunk to BR-ASW3
+BR-DSW1,Vlan10,virtual,true,,,SVI USERS - HSRP active
+BR-DSW1,Vlan20,virtual,true,,,SVI VOICE - HSRP standby
+BR-DSW1,Vlan30,virtual,true,,,SVI SERVERS - HSRP standby
+BR-DSW1,Vlan99,virtual,true,,,SVI MGMT - HSRP active
+BR-DSW2,GigabitEthernet1/0/4,1000base-t,true,,Port-channel1,Po1 member
+BR-DSW2,GigabitEthernet1/0/5,1000base-t,true,,Port-channel1,Po1 member
+BR-DSW2,GigabitEthernet1/0/1,1000base-t,true,tagged,,trunk to BR-ASW1
+BR-DSW2,GigabitEthernet1/0/2,1000base-t,true,tagged,,trunk to BR-ASW2
+BR-DSW2,GigabitEthernet1/0/3,1000base-t,true,tagged,,trunk to BR-ASW3
+BR-DSW2,Vlan10,virtual,true,,,SVI USERS - HSRP standby
+BR-DSW2,Vlan20,virtual,true,,,SVI VOICE - HSRP active
+BR-DSW2,Vlan30,virtual,true,,,SVI SERVERS - HSRP active
+BR-DSW2,Vlan99,virtual,true,,,SVI MGMT - HSRP standby
+BR-ASW1,GigabitEthernet0/1,1000base-t,true,tagged,,trunk to BR-DSW1
+BR-ASW1,GigabitEthernet0/2,1000base-t,true,tagged,,trunk to BR-DSW2
+BR-ASW1,Vlan99,virtual,true,,,management SVI
+BR-ASW2,GigabitEthernet0/1,1000base-t,true,tagged,,trunk to BR-DSW1
+BR-ASW2,GigabitEthernet0/2,1000base-t,true,tagged,,trunk to BR-DSW2
+BR-ASW2,Vlan99,virtual,true,,,management SVI
+BR-ASW3,GigabitEthernet0/1,1000base-t,true,tagged,,trunk to BR-DSW1
+BR-ASW3,GigabitEthernet0/2,1000base-t,true,tagged,,trunk to BR-DSW2
+BR-ASW3,Vlan99,virtual,true,,,management SVI
+HQ-ASW1,FastEthernet0/1,100base-tx,true,access,,LWAP1 - VLAN 99
+HQ-ASW1,FastEthernet0/2,100base-tx,true,tagged,,"trunk to WLC1 - VLAN 40,50,99 native 99"
+LWAP1,GigabitEthernet0,1000base-t,true,,,uplink to HQ-ASW1
+WLC1,GigabitEthernet0/1,1000base-t,true,tagged,,uplink to HQ-ASW1
+BR-ASW1,FastEthernet0/1,100base-tx,true,access,,LWAP2 - VLAN 99
+LWAP2,GigabitEthernet0,1000base-t,true,,,uplink to BR-ASW1
+BR-ASW3,FastEthernet0/1,100base-tx,true,access,,SRV1 - VLAN 30
+SRV1,FastEthernet0,100base-tx,true,,,uplink to BR-ASW3

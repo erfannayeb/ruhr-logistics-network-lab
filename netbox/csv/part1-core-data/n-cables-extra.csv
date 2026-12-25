@@ -1,0 +1,12 @@
+side_a_device,side_a_type,side_a_name,side_b_device,side_b_type,side_b_name,status,type,description
+EDGE-R1,dcim.interface,GigabitEthernet0/0,CORE1,dcim.interface,GigabitEthernet1/0/1,connected,cat6,EDGE-R1 - CORE1
+EDGE-R1,dcim.interface,GigabitEthernet0/1,CORE2,dcim.interface,GigabitEthernet1/0/1,connected,cat6,EDGE-R1 - CORE2
+CORE1,dcim.interface,GigabitEthernet1/0/2,CORE2,dcim.interface,GigabitEthernet1/0/2,connected,cat6,CORE1 - CORE2 Po1 member
+CORE1,dcim.interface,GigabitEthernet1/0/3,CORE2,dcim.interface,GigabitEthernet1/0/3,connected,cat6,CORE1 - CORE2 Po1 member
+ISP1,dcim.interface,GigabitEthernet0/0,EDGE-R1,dcim.interface,GigabitEthernet0/2,connected,cat6,ISP1 - EDGE-R1
+ISP2,dcim.interface,GigabitEthernet0/0/0,EDGE-R1,dcim.interface,GigabitEthernet0/0/0,connected,smf,ISP2 - EDGE-R1 fibre
+INET-R,dcim.interface,GigabitEthernet0/0,ISP1,dcim.interface,GigabitEthernet0/1,connected,cat6,INET-R - ISP1
+INET-R,dcim.interface,GigabitEthernet0/1,ISP2,dcim.interface,GigabitEthernet0/1,connected,cat6,INET-R - ISP2
+INET-R,dcim.interface,GigabitEthernet0/2,PUBLIC-SRV,dcim.interface,FastEthernet0,connected,cat6,INET-R - PUBLIC-SRV
+ESS-R1,dcim.interface,GigabitEthernet0/0,ISP2,dcim.interface,GigabitEthernet0/2,connected,cat6,ESS-R1 - ISP2 internet line
+ESS-R1,dcim.interface,GigabitEthernet0/1,ESS-SW,dcim.interface,GigabitEthernet0/1,connected,cat6,ESS-R1 - ESS-SW trunk

@@ -1,0 +1,19 @@
+site,vid,name,status,description
+HQ Bochum,10,USERS,active,PCs - HSRP active HQ-DSW1
+HQ Bochum,20,VOICE,active,IP phones - HSRP active HQ-DSW2
+HQ Bochum,40,STAFF-WIFI,active,Staff wireless - HSRP active HQ-DSW2
+HQ Bochum,50,GUEST-WIFI,active,Guest wireless - internet only
+HQ Bochum,99,MGMT,active,Management - HSRP active HQ-DSW1
+HQ Bochum,666,PARKING,reserved,Unused ports - shut down
+HQ Bochum,999,NATIVE,reserved,Native VLAN on trunks - no traffic
+Branch Dortmund,10,USERS,active,PCs - HSRP active BR-DSW1
+Branch Dortmund,20,VOICE,active,IP phones - HSRP active BR-DSW2
+Branch Dortmund,30,SERVERS,active,SRV1 - HSRP active BR-DSW2
+Branch Dortmund,99,MGMT,active,Management - HSRP active BR-DSW1
+Branch Dortmund,666,PARKING,reserved,Unused ports - shut down
+Branch Dortmund,999,NATIVE,reserved,Native VLAN on trunks - no traffic
+Branch Essen,10,USERS,active,PCs - gateway ESS-R1 G0/1.10
+Branch Essen,20,VOICE,active,IP phones - gateway ESS-R1 G0/1.20
+Branch Essen,99,MGMT,active,Management - gateway ESS-R1 G0/1.99
+Branch Essen,666,PARKING,reserved,Unused ports - shut down
+Branch Essen,999,NATIVE,reserved,Native VLAN on trunks - no traffic

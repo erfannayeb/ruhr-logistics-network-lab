@@ -1,0 +1,5 @@
+site,name,status,form_factor,width,u_height,description
+HQ Bochum,HQ-RACK1,active,4-post-cabinet,19,42,"Main rack - edge, core, distribution, access"
+Branch Dortmund,BR-RACK1,active,4-post-cabinet,19,42,"Branch rack - distribution, access, SRV1"
+Branch Essen,ESS-RACK1,active,wall-cabinet,19,12,Small wall cabinet - router and switch
+Internet (simulated),INET-RACK1,active,4-post-cabinet,19,42,Lab only - simulated ISPs

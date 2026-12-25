@@ -1,0 +1,2 @@
+name,mode,ike_policy,ipsec_policy,description
+VPN-ESSEN,esp,IKE-POLICY-ESSEN,IPSEC-POLICY-ESSEN,Crypto map for Tunnel0

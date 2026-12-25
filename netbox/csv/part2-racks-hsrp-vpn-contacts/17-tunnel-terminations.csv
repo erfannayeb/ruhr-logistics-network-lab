@@ -1,0 +1,3 @@
+tunnel,role,device,termination_type,termination,outside_ip
+HQ-ESSEN-GRE,peer,EDGE-R1,dcim.interface,Tunnel0,203.0.113.2/30
+HQ-ESSEN-GRE,peer,ESS-R1,dcim.interface,Tunnel0,198.51.100.10/30

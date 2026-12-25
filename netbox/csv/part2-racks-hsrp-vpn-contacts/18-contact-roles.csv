@@ -1,0 +1,4 @@
+name,slug,description
+NOC,noc,First contact for outages
+Site Contact,site-contact,Local person at the site
+ISP Support,isp-support,Provider support line

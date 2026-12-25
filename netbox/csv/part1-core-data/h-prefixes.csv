@@ -1,0 +1,26 @@
+prefix,status,role,scope_type,scope_id,vlan_site,vlan,description
+10.10.0.0/16,container,,dcim.site,1,,,HQ Bochum - all subnets
+10.20.0.0/16,container,,dcim.site,2,,,Branch Dortmund - all subnets
+10.30.0.0/16,container,,dcim.site,3,,,Branch Essen - all subnets
+10.10.10.0/24,active,Users,dcim.site,1,HQ Bochum,10,HQ users
+10.10.20.0/24,active,Voice,dcim.site,1,HQ Bochum,20,HQ phones
+10.10.40.0/24,active,Wireless,dcim.site,1,HQ Bochum,40,HQ staff Wi-Fi
+10.10.50.0/24,active,Wireless,dcim.site,1,HQ Bochum,50,HQ guest Wi-Fi
+10.10.99.0/27,active,Management,dcim.site,1,HQ Bochum,99,HQ management
+10.20.10.0/24,active,Users,dcim.site,2,Branch Dortmund,10,Branch users
+10.20.20.0/24,active,Voice,dcim.site,2,Branch Dortmund,20,Branch phones
+10.20.30.0/24,active,Servers,dcim.site,2,Branch Dortmund,30,Servers - SRV1
+10.20.99.0/27,active,Management,dcim.site,2,Branch Dortmund,99,Branch management
+10.30.10.0/24,active,Users,dcim.site,3,Branch Essen,10,Essen users
+10.30.20.0/24,active,Voice,dcim.site,3,Branch Essen,20,Essen phones
+10.30.99.0/27,active,Management,dcim.site,3,Branch Essen,99,Essen management
+10.255.0.0/24,active,Point-to-point,,,,,Routed /30 links core - DSW - EDGE
+10.255.1.0/29,active,Point-to-point,,,,,GRE tunnels EDGE-R1 - ESS-R1
+10.255.255.0/24,active,Loopbacks,,,,,Loopback0 /32 - OSPF router IDs
+203.0.113.64/28,active,Public,dcim.site,1,,,Company public block - PAT pool and static NAT
+203.0.113.0/30,active,Point-to-point,dcim.site,4,,,EDGE-R1 - ISP1
+198.51.100.0/30,active,Point-to-point,dcim.site,4,,,EDGE-R1 - ISP2
+198.51.100.8/30,active,Point-to-point,dcim.site,4,,,ESS-R1 - ISP2
+100.64.1.0/30,active,Point-to-point,dcim.site,4,,,ISP1 - INET-R
+100.64.2.0/30,active,Point-to-point,dcim.site,4,,,ISP2 - INET-R
+192.0.2.0/24,active,Servers,dcim.site,4,,,Public server LAN - PUBLIC-SRV

@@ -1,0 +1,2 @@
+name,version,mode,proposals,description
+IKE-POLICY-ESSEN,1,main,IKE-AES256-SHA-DH14,"IKEv1 main mode, pre-shared key"

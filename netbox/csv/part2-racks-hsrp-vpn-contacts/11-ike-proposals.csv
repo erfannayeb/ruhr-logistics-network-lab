@@ -1,0 +1,2 @@
+name,authentication_method,encryption_algorithm,authentication_algorithm,group,sa_lifetime,description
+IKE-AES256-SHA-DH14,preshared-keys,aes-256-cbc,hmac-sha1,14,86400,Phase 1 - Essen VPN

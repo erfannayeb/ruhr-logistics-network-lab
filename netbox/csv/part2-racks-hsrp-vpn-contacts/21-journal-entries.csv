@@ -1,0 +1,6 @@
+assigned_object_type,assigned_object_id,kind,comments
+dcim.site,1,info,"Ruhr Logistics lab created: HQ Bochum with EDGE-R1, two cores, HSRP distribution pair, three access switches."
+dcim.site,2,info,"Branch Dortmund added: distribution pair, three access switches, SRV1 (DNS, syslog, TFTP, SNMP)."
+dcim.site,3,success,"Branch Essen added: GRE over IPsec tunnel to EDGE-R1 via ISP2, local internet breakout with NAT."
+dcim.device,5,warning,Planned change: ISP1 failover test - shut G0/2 and confirm floating default via ISP2 (AD 2).
+dcim.device,6,info,"CORE1-CORE2 Port-channel1 converted to Layer 3 LACP EtherChannel, 10.255.0.8/30."

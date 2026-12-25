@@ -1,0 +1,9 @@
+object_type,object_id,contact,role,priority
+dcim.site,1,NOC On-Call,NOC,primary
+dcim.site,2,NOC On-Call,NOC,primary
+dcim.site,3,NOC On-Call,NOC,primary
+dcim.site,1,Bochum IT,Site Contact,secondary
+dcim.site,2,Dortmund IT,Site Contact,secondary
+dcim.site,3,Essen IT,Site Contact,secondary
+dcim.device,1,ISP1 Support,ISP Support,primary
+dcim.device,2,ISP2 Support,ISP Support,primary

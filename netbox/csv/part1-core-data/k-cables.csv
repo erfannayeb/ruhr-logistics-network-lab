@@ -1,0 +1,29 @@
+side_a_device,side_a_type,side_a_name,side_b_device,side_b_type,side_b_name,status,type,description
+CORE1,dcim.interface,GigabitEthernet1/0/10,HQ-DSW1,dcim.interface,GigabitEthernet1/0/23,connected,cat6,CORE1 - HQ-DSW1 routed
+CORE1,dcim.interface,GigabitEthernet1/0/11,HQ-DSW2,dcim.interface,GigabitEthernet1/0/23,connected,cat6,CORE1 - HQ-DSW2 routed
+CORE1,dcim.interface,GigabitEthernet1/0/12,BR-DSW1,dcim.interface,GigabitEthernet1/0/23,connected,cat6,CORE1 - BR-DSW1 routed
+CORE1,dcim.interface,GigabitEthernet1/0/13,BR-DSW2,dcim.interface,GigabitEthernet1/0/23,connected,cat6,CORE1 - BR-DSW2 routed
+CORE2,dcim.interface,GigabitEthernet1/0/10,HQ-DSW1,dcim.interface,GigabitEthernet1/0/24,connected,cat6,CORE2 - HQ-DSW1 routed
+CORE2,dcim.interface,GigabitEthernet1/0/11,HQ-DSW2,dcim.interface,GigabitEthernet1/0/24,connected,cat6,CORE2 - HQ-DSW2 routed
+CORE2,dcim.interface,GigabitEthernet1/0/12,BR-DSW1,dcim.interface,GigabitEthernet1/0/24,connected,cat6,CORE2 - BR-DSW1 routed
+CORE2,dcim.interface,GigabitEthernet1/0/13,BR-DSW2,dcim.interface,GigabitEthernet1/0/24,connected,cat6,CORE2 - BR-DSW2 routed
+HQ-DSW1,dcim.interface,GigabitEthernet1/0/4,HQ-DSW2,dcim.interface,GigabitEthernet1/0/4,connected,cat6,HQ-DSW1 - HQ-DSW2 Po1 member
+HQ-DSW1,dcim.interface,GigabitEthernet1/0/5,HQ-DSW2,dcim.interface,GigabitEthernet1/0/5,connected,cat6,HQ-DSW1 - HQ-DSW2 Po1 member
+HQ-DSW1,dcim.interface,GigabitEthernet1/0/1,HQ-ASW1,dcim.interface,GigabitEthernet0/1,connected,cat6,HQ-DSW1 - HQ-ASW1 trunk
+HQ-DSW2,dcim.interface,GigabitEthernet1/0/1,HQ-ASW1,dcim.interface,GigabitEthernet0/2,connected,cat6,HQ-DSW2 - HQ-ASW1 trunk
+HQ-DSW1,dcim.interface,GigabitEthernet1/0/2,HQ-ASW2,dcim.interface,GigabitEthernet0/1,connected,cat6,HQ-DSW1 - HQ-ASW2 trunk
+HQ-DSW2,dcim.interface,GigabitEthernet1/0/2,HQ-ASW2,dcim.interface,GigabitEthernet0/2,connected,cat6,HQ-DSW2 - HQ-ASW2 trunk
+HQ-DSW1,dcim.interface,GigabitEthernet1/0/3,HQ-ASW3,dcim.interface,GigabitEthernet0/1,connected,cat6,HQ-DSW1 - HQ-ASW3 trunk
+HQ-DSW2,dcim.interface,GigabitEthernet1/0/3,HQ-ASW3,dcim.interface,GigabitEthernet0/2,connected,cat6,HQ-DSW2 - HQ-ASW3 trunk
+BR-DSW1,dcim.interface,GigabitEthernet1/0/4,BR-DSW2,dcim.interface,GigabitEthernet1/0/4,connected,cat6,BR-DSW1 - BR-DSW2 Po1 member
+BR-DSW1,dcim.interface,GigabitEthernet1/0/5,BR-DSW2,dcim.interface,GigabitEthernet1/0/5,connected,cat6,BR-DSW1 - BR-DSW2 Po1 member
+BR-DSW1,dcim.interface,GigabitEthernet1/0/1,BR-ASW1,dcim.interface,GigabitEthernet0/1,connected,cat6,BR-DSW1 - BR-ASW1 trunk
+BR-DSW2,dcim.interface,GigabitEthernet1/0/1,BR-ASW1,dcim.interface,GigabitEthernet0/2,connected,cat6,BR-DSW2 - BR-ASW1 trunk
+BR-DSW1,dcim.interface,GigabitEthernet1/0/2,BR-ASW2,dcim.interface,GigabitEthernet0/1,connected,cat6,BR-DSW1 - BR-ASW2 trunk
+BR-DSW2,dcim.interface,GigabitEthernet1/0/2,BR-ASW2,dcim.interface,GigabitEthernet0/2,connected,cat6,BR-DSW2 - BR-ASW2 trunk
+BR-DSW1,dcim.interface,GigabitEthernet1/0/3,BR-ASW3,dcim.interface,GigabitEthernet0/1,connected,cat6,BR-DSW1 - BR-ASW3 trunk
+BR-DSW2,dcim.interface,GigabitEthernet1/0/3,BR-ASW3,dcim.interface,GigabitEthernet0/2,connected,cat6,BR-DSW2 - BR-ASW3 trunk
+HQ-ASW1,dcim.interface,FastEthernet0/1,LWAP1,dcim.interface,GigabitEthernet0,connected,cat6,HQ-ASW1 - LWAP1
+HQ-ASW1,dcim.interface,FastEthernet0/2,WLC1,dcim.interface,GigabitEthernet0/1,connected,cat6,HQ-ASW1 - WLC1 trunk
+BR-ASW1,dcim.interface,FastEthernet0/1,LWAP2,dcim.interface,GigabitEthernet0,connected,cat6,BR-ASW1 - LWAP2
+BR-ASW3,dcim.interface,FastEthernet0/1,SRV1,dcim.interface,FastEthernet0,connected,cat6,BR-ASW3 - SRV1

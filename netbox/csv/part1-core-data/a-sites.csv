@@ -1,0 +1,5 @@
+name,slug,status,region,time_zone,description
+HQ Bochum,hq-bochum,active,Ruhr,Europe/Berlin,"Headquarters - core, edge router, internet"
+Branch Dortmund,branch-dortmund,active,Ruhr,Europe/Berlin,Branch office - WAN link to HQ
+Branch Essen,branch-essen,active,Ruhr,Europe/Berlin,Small branch - GRE over IPsec VPN
+Internet (simulated),internet-sim,active,Ruhr,Europe/Berlin,ISP1 ISP2 INET-R PUBLIC-SRV - lab only

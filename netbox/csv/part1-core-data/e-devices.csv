@@ -1,0 +1,24 @@
+name,role,manufacturer,device_type,site,status
+ISP1,ISP Router,Cisco,ISR 2911,Internet (simulated),active
+ISP2,ISP Router,Cisco,ISR 2911,Internet (simulated),active
+INET-R,ISP Router,Cisco,ISR 2911,Internet (simulated),active
+PUBLIC-SRV,Server,Generic,Server,Internet (simulated),active
+EDGE-R1,Edge Router,Cisco,ISR 2911,HQ Bochum,active
+CORE1,Core Switch,Cisco,Catalyst 3650-24PS,HQ Bochum,active
+CORE2,Core Switch,Cisco,Catalyst 3650-24PS,HQ Bochum,active
+HQ-DSW1,Distribution Switch,Cisco,Catalyst 3650-24PS,HQ Bochum,active
+HQ-DSW2,Distribution Switch,Cisco,Catalyst 3650-24PS,HQ Bochum,active
+HQ-ASW1,Access Switch,Cisco,Catalyst 2960-24TT,HQ Bochum,active
+HQ-ASW2,Access Switch,Cisco,Catalyst 2960-24TT,HQ Bochum,active
+HQ-ASW3,Access Switch,Cisco,Catalyst 2960-24TT,HQ Bochum,active
+WLC1,Wireless Controller,Cisco,WLC 2504,HQ Bochum,active
+LWAP1,Access Point,Cisco,Aironet LWAP,HQ Bochum,active
+BR-DSW1,Distribution Switch,Cisco,Catalyst 3650-24PS,Branch Dortmund,active
+BR-DSW2,Distribution Switch,Cisco,Catalyst 3650-24PS,Branch Dortmund,active
+BR-ASW1,Access Switch,Cisco,Catalyst 2960-24TT,Branch Dortmund,active
+BR-ASW2,Access Switch,Cisco,Catalyst 2960-24TT,Branch Dortmund,active
+BR-ASW3,Access Switch,Cisco,Catalyst 2960-24TT,Branch Dortmund,active
+SRV1,Server,Generic,Server,Branch Dortmund,active
+LWAP2,Access Point,Cisco,Aironet LWAP,Branch Dortmund,active
+ESS-R1,Branch Router,Cisco,ISR 2911,Branch Essen,active
+ESS-SW,Access Switch,Cisco,Catalyst 2960-24TT,Branch Essen,active

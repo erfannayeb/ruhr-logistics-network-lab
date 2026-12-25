@@ -1,0 +1,10 @@
+name,slug,color,description
+ISP Router,isp-router,9e9e9e,Simulated internet provider
+Edge Router,edge-router,ff9800,NAT and internet edge
+Core Switch,core-switch,00bcd4,Routed core between sites
+Distribution Switch,distribution-switch,4caf50,VLAN gateways HSRP
+Access Switch,access-switch,8bc34a,Access ports for users
+Branch Router,branch-router,9c27b0,Branch VPN router
+Server,server,607d8b,Servers
+Wireless Controller,wireless-controller,673ab7,WLC
+Access Point,access-point,3f51b5,Lightweight AP

@@ -1,0 +1,22 @@
+id,name,site,rack,position,face
+1,ISP1,Internet (simulated),INET-RACK1,41,front
+2,ISP2,Internet (simulated),INET-RACK1,38,front
+3,INET-R,Internet (simulated),INET-RACK1,35,front
+4,PUBLIC-SRV,Internet (simulated),INET-RACK1,33,front
+5,EDGE-R1,HQ Bochum,HQ-RACK1,41,front
+6,CORE1,HQ Bochum,HQ-RACK1,39,front
+7,CORE2,HQ Bochum,HQ-RACK1,38,front
+8,HQ-DSW1,HQ Bochum,HQ-RACK1,36,front
+9,HQ-DSW2,HQ Bochum,HQ-RACK1,35,front
+10,HQ-ASW1,HQ Bochum,HQ-RACK1,33,front
+11,HQ-ASW2,HQ Bochum,HQ-RACK1,32,front
+12,HQ-ASW3,HQ Bochum,HQ-RACK1,31,front
+13,WLC1,HQ Bochum,HQ-RACK1,29,front
+15,BR-DSW1,Branch Dortmund,BR-RACK1,40,front
+16,BR-DSW2,Branch Dortmund,BR-RACK1,39,front
+17,BR-ASW1,Branch Dortmund,BR-RACK1,37,front
+18,BR-ASW2,Branch Dortmund,BR-RACK1,36,front
+19,BR-ASW3,Branch Dortmund,BR-RACK1,35,front
+20,SRV1,Branch Dortmund,BR-RACK1,33,front
+22,ESS-R1,Branch Essen,ESS-RACK1,11,front
+23,ESS-SW,Branch Essen,ESS-RACK1,9,front

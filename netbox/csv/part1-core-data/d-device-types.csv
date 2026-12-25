@@ -1,0 +1,7 @@
+manufacturer,model,slug,u_height
+Cisco,ISR 2911,cisco-isr-2911,2
+Cisco,Catalyst 3650-24PS,cisco-catalyst-3650-24ps,1
+Cisco,Catalyst 2960-24TT,cisco-catalyst-2960-24tt,1
+Cisco,WLC 2504,cisco-wlc-2504,1
+Cisco,Aironet LWAP,cisco-aironet-lwap,0
+Generic,Server,generic-server,1

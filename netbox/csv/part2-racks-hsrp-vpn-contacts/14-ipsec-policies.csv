@@ -1,0 +1,2 @@
+name,proposals,description
+IPSEC-POLICY-ESSEN,ESP-AES256-SHA,Protects GRE between EDGE-R1 and ESS-R1

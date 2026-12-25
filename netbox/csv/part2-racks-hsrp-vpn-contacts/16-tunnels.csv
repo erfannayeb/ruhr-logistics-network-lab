@@ -1,0 +1,2 @@
+name,status,encapsulation,ipsec_profile,description
+HQ-ESSEN-GRE,active,gre,VPN-ESSEN,"GRE over IPsec, OSPF area 0, 10.255.1.0/30"

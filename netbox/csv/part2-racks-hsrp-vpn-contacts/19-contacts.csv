@@ -1,0 +1,7 @@
+name,title,email,phone,description
+NOC On-Call,24/7 Network Operations,noc@ruhrlogistics.example,+49 234 000000,Lab - fictional contact
+Bochum IT,Site IT,it-bochum@ruhrlogistics.example,,Lab - fictional contact
+Dortmund IT,Site IT,it-dortmund@ruhrlogistics.example,,Lab - fictional contact
+Essen IT,Site IT,it-essen@ruhrlogistics.example,,Lab - fictional contact
+ISP1 Support,Provider NOC,support@isp1.example,,Lab - fictional contact
+ISP2 Support,Provider NOC,support@isp2.example,,Lab - fictional contact

@@ -1,0 +1,26 @@
+device,name,type,enabled,mode,lag,parent,description
+CORE1,GigabitEthernet1/0/1,1000base-t,true,,,,routed /30 to EDGE-R1
+CORE2,GigabitEthernet1/0/1,1000base-t,true,,,,routed /30 to EDGE-R1
+CORE1,GigabitEthernet1/0/2,1000base-t,true,,Port-channel1,,Po1 member (L3 LACP)
+CORE1,GigabitEthernet1/0/3,1000base-t,true,,Port-channel1,,Po1 member (L3 LACP)
+CORE2,GigabitEthernet1/0/2,1000base-t,true,,Port-channel1,,Po1 member (L3 LACP)
+CORE2,GigabitEthernet1/0/3,1000base-t,true,,Port-channel1,,Po1 member (L3 LACP)
+ISP1,GigabitEthernet0/0,1000base-t,true,,,,to EDGE-R1 G0/2 (customer link)
+ISP1,GigabitEthernet0/1,1000base-t,true,,,,to INET-R G0/0 - OSPF 100
+ISP2,GigabitEthernet0/0/0,1000base-x-sfp,true,,,,fibre to EDGE-R1 G0/0/0 (customer link)
+ISP2,GigabitEthernet0/1,1000base-t,true,,,,to INET-R G0/1 - OSPF 100
+ISP2,GigabitEthernet0/2,1000base-t,true,,,,to ESS-R1 G0/0 (Essen internet line)
+INET-R,GigabitEthernet0/0,1000base-t,true,,,,to ISP1 G0/1
+INET-R,GigabitEthernet0/1,1000base-t,true,,,,to ISP2 G0/1
+INET-R,GigabitEthernet0/2,1000base-t,true,,,,public server LAN
+PUBLIC-SRV,FastEthernet0,100base-tx,true,,,,to INET-R G0/2
+ESS-R1,Loopback0,virtual,true,,,,OSPF router ID
+ESS-R1,GigabitEthernet0/0,1000base-t,true,,,,"to ISP2 G0/2 - NAT outside, crypto map"
+ESS-R1,GigabitEthernet0/1,1000base-t,true,tagged,,,trunk to ESS-SW (router-on-a-stick)
+ESS-R1,GigabitEthernet0/1.10,virtual,true,,,GigabitEthernet0/1,subinterface VLAN 10 USERS
+ESS-R1,GigabitEthernet0/1.20,virtual,true,,,GigabitEthernet0/1,subinterface VLAN 20 VOICE
+ESS-R1,GigabitEthernet0/1.99,virtual,true,,,GigabitEthernet0/1,subinterface VLAN 99 MGMT
+ESS-R1,Tunnel0,virtual,true,,,,GRE over IPsec to EDGE-R1 (via ISP2)
+EDGE-R1,Tunnel0,virtual,true,,,,GRE over IPsec to ESS-R1
+ESS-SW,GigabitEthernet0/1,1000base-t,true,tagged,,,trunk to ESS-R1
+ESS-SW,Vlan99,virtual,true,,,,management SVI

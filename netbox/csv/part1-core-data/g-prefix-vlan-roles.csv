@@ -1,0 +1,9 @@
+name,slug,weight
+Users,users,1000
+Voice,voice,1000
+Wireless,wireless,1000
+Management,management,1000
+Servers,servers,1000
+Point-to-point,point-to-point,1000
+Loopbacks,loopbacks,1000
+Public,public,1000

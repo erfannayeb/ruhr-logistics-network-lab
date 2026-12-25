@@ -1,0 +1,10 @@
+protocol,group_id,name,description
+hsrp,10,HQ-HSRP-10,HQ VLAN 10 USERS - active HQ-DSW1
+hsrp,20,HQ-HSRP-20,HQ VLAN 20 VOICE - active HQ-DSW2
+hsrp,40,HQ-HSRP-40,HQ VLAN 40 STAFF-WIFI - active HQ-DSW2
+hsrp,50,HQ-HSRP-50,HQ VLAN 50 GUEST-WIFI - active HQ-DSW2
+hsrp,99,HQ-HSRP-99,HQ VLAN 99 MGMT - active HQ-DSW1
+hsrp,10,BR-HSRP-10,BR VLAN 10 USERS - active BR-DSW1
+hsrp,20,BR-HSRP-20,BR VLAN 20 VOICE - active BR-DSW2
+hsrp,30,BR-HSRP-30,BR VLAN 30 SERVERS - active BR-DSW2
+hsrp,99,BR-HSRP-99,BR VLAN 99 MGMT - active BR-DSW1

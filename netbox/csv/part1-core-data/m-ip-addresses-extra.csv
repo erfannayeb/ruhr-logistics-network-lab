@@ -1,0 +1,20 @@
+address,status,role,device,interface,is_primary,description
+10.255.0.2/30,active,,CORE1,GigabitEthernet1/0/1,,CORE1 - EDGE-R1
+10.255.0.6/30,active,,CORE2,GigabitEthernet1/0/1,,CORE2 - EDGE-R1
+203.0.113.1/30,active,,ISP1,GigabitEthernet0/0,true,ISP1 - EDGE-R1
+100.64.1.2/30,active,,ISP1,GigabitEthernet0/1,,ISP1 - INET-R
+198.51.100.1/30,active,,ISP2,GigabitEthernet0/0/0,true,ISP2 - EDGE-R1
+100.64.2.2/30,active,,ISP2,GigabitEthernet0/1,,ISP2 - INET-R
+198.51.100.9/30,active,,ISP2,GigabitEthernet0/2,,ISP2 - ESS-R1
+100.64.1.1/30,active,,INET-R,GigabitEthernet0/0,true,INET-R - ISP1
+100.64.2.1/30,active,,INET-R,GigabitEthernet0/1,,INET-R - ISP2
+192.0.2.1/24,active,,INET-R,GigabitEthernet0/2,,gateway public server LAN
+192.0.2.10/24,active,,PUBLIC-SRV,FastEthernet0,true,public web server
+10.255.255.31/32,active,loopback,ESS-R1,Loopback0,true,Loopback0 - OSPF RID
+198.51.100.10/30,active,,ESS-R1,GigabitEthernet0/0,,ESS-R1 - ISP2
+10.30.10.1/24,active,,ESS-R1,GigabitEthernet0/1.10,,gateway VLAN 10 USERS
+10.30.20.1/24,active,,ESS-R1,GigabitEthernet0/1.20,,gateway VLAN 20 VOICE
+10.30.99.1/27,active,,ESS-R1,GigabitEthernet0/1.99,,gateway VLAN 99 MGMT
+10.255.1.2/30,active,,ESS-R1,Tunnel0,,Tunnel0 - EDGE-R1
+10.255.1.1/30,active,,EDGE-R1,Tunnel0,,Tunnel0 - ESS-R1
+10.30.99.11/27,active,,ESS-SW,Vlan99,true,ESS-SW management
